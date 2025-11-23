@@ -1,0 +1,94 @@
+[
+  {
+    "id": 1,
+    "question": "What type of work do you enjoy?",
+    "options": [
+      "Analytical",
+      "Creative",
+      "Managerial",
+      "Technical"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Which sector excites you the most?",
+    "options": [
+      "IT",
+      "Healthcare",
+      "Business",
+      "Education"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Do you prefer working with\u2026",
+    "options": [
+      "People",
+      "Machines",
+      "Both"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Your favorite subject in college?",
+    "options": [
+      "Math",
+      "Biology",
+      "Economics",
+      "Computer Science"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "What motivates you?",
+    "options": [
+      "High Salary",
+      "Research",
+      "Social Impact",
+      "Innovation"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Preferred job type?",
+    "options": [
+      "Government",
+      "Startup",
+      "MNC",
+      "Freelance"
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Do you like solving problems or managing people?",
+    "options": [
+      "Problems",
+      "People"
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Do you like continuous learning?",
+    "options": [
+      "Yes",
+      "No"
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Preferred work environment?",
+    "options": [
+      "Team",
+      "Solo",
+      "Hybrid"
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Do you like theory or practical?",
+    "options": [
+      "Theory",
+      "Practical"
+    ]
+  }
+]

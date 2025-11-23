@@ -1,0 +1,117 @@
+{
+  "1": {
+    "Analytical": [
+      "Analytical"
+    ],
+    "Creative": [
+      "Creative"
+    ],
+    "Managerial": [
+      "Managerial"
+    ],
+    "Technical": [
+      "Technical"
+    ]
+  },
+  "2": {
+    "IT": [
+      "IT"
+    ],
+    "Healthcare": [
+      "Healthcare"
+    ],
+    "Business": [
+      "Business"
+    ],
+    "Education": [
+      "Education"
+    ]
+  },
+  "3": {
+    "People": [
+      "People"
+    ],
+    "Machines": [
+      "Machines"
+    ],
+    "Both": [
+      "People",
+      "Machines"
+    ]
+  },
+  "4": {
+    "Math": [
+      "Math"
+    ],
+    "Biology": [
+      "Biology"
+    ],
+    "Economics": [
+      "Economics"
+    ],
+    "Computer Science": [
+      "CS"
+    ]
+  },
+  "5": {
+    "High Salary": [
+      "Salary"
+    ],
+    "Research": [
+      "Research"
+    ],
+    "Social Impact": [
+      "Social Impact"
+    ],
+    "Innovation": [
+      "Innovation"
+    ]
+  },
+  "6": {
+    "Government": [
+      "Government"
+    ],
+    "Startup": [
+      "Startup"
+    ],
+    "MNC": [
+      "MNC"
+    ],
+    "Freelance": [
+      "Freelance"
+    ]
+  },
+  "7": {
+    "Problems": [
+      "Problems"
+    ],
+    "People": [
+      "People"
+    ]
+  },
+  "8": {
+    "Yes": [
+      "Continuous Learning"
+    ],
+    "No": []
+  },
+  "9": {
+    "Team": [
+      "Team"
+    ],
+    "Solo": [
+      "Solo"
+    ],
+    "Hybrid": [
+      "Hybrid"
+    ]
+  },
+  "10": {
+    "Theory": [
+      "Theory"
+    ],
+    "Practical": [
+      "Practical"
+    ]
+  }
+}

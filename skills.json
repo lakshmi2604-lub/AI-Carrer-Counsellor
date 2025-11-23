@@ -1,0 +1,67 @@
+{
+  "python": [
+    "numpy",
+    "pandas",
+    "flask",
+    "django",
+    "scikit-learn",
+    "tensorflow"
+  ],
+  "java": [
+    "spring",
+    "hibernate",
+    "jsp",
+    "servlets",
+    "android"
+  ],
+  "javascript": [
+    "react",
+    "node.js",
+    "angular",
+    "express",
+    "vue.js"
+  ],
+  "sql": [
+    "mysql",
+    "postgresql",
+    "oracle",
+    "mongodb",
+    "sqlite"
+  ],
+  "html": [
+    "css",
+    "bootstrap",
+    "javascript",
+    "react"
+  ],
+  "machine learning": [
+    "tensorflow",
+    "keras",
+    "pytorch",
+    "scikit-learn",
+    "nlp"
+  ],
+  "data science": [
+    "python",
+    "r",
+    "sql",
+    "pandas",
+    "matplotlib",
+    "statistics"
+  ],
+  "cybersecurity": [
+    "network security",
+    "cryptography",
+    "penetration testing",
+    "firewall",
+    "linux"
+  ],
+  "cloud computing": [
+    "aws",
+    "azure",
+    "google cloud",
+    "docker",
+    "kubernetes",
+    "ci/cd"
+  ]
+}
